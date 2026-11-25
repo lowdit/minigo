@@ -18,9 +18,9 @@
     "minigo/main-nav"
   ],
   "internal": [
-    "lowdit/hooks/head",
-    "lowdit/hooks/header",
-    "lowdit/hooks/body-end"
+    "search/hook-head",
+    "search/hook-header",
+    "search/hook-body-end"
   ],
   "params": [
     "search",
