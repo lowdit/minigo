@@ -37,3 +37,12 @@
   sheet = "thinktank"
 [params.lowdit.models.decks]
   home = "home/presentations.html"
+
+# Recherche Pagefind inscrite aux points d'accroche du kit (active si
+# [params.lowdit] search = "pagefind").
+[params.lowdit.hooks.head]
+  search = "search/hook-head.html"
+[params.lowdit.hooks.header]
+  search = "search/hook-header.html"
+[params.lowdit.hooks.bodyEnd]
+  search = "search/hook-body-end.html"

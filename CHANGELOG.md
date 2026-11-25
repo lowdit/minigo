@@ -13,6 +13,12 @@ Changement d'architecture : minigo devient le **site navigable minimal**
 
 ### Cassé
 
+- **Recherche Pagefind inscrite par registre** : les fichiers
+  `lowdit/hooks/{head,header,body-end}` de minigo deviennent
+  `search/hook-{head,header,body-end}` et sont inscrits dans
+  `[params.lowdit.hooks]`. Où : un site qui redéfinissait un de ces points
+  d'accroche en écrasant Pagefind. Migrer : inscrire son partial dans
+  `[params.lowdit.hooks.<point>]` au lieu de redéfinir le fichier.
 - **`siteProfile = "catalog"` n'est plus posé par défaut** par minigo : le
   modèle par défaut (`catalog`) vient du kit. Même rendu.
   Où : un site qui lisait `site.Params.lowdit.siteProfile` dans ses gabarits.
