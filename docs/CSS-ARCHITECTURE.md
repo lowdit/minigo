@@ -24,17 +24,14 @@ ou chemins statiques). Volonté lowtech — pas de SCSS/PostCSS.
 Toute modification de couche (tokens, base, composants, utilities) suit la **stratégie a11y thème** : [`A11Y-DEVELOPMENT.md`](A11Y-DEVELOPMENT.md) · [`../../lowtech-dev-method/docs/STRATEGIE-A11Y-THEME-MINIGO.md`](../../lowtech-dev-method/docs/STRATEGIE-A11Y-THEME-MINIGO.md).  
 Attention aux **conflits de spécificité** entre prose (`.doc-body a`) et composants (`a.minigo-btn`).
 
-## Schémas de couleur (2026-11-02)
+## Couleurs (2026-11-26)
 
-Arbitrage **progressif** (option A étendue) — voir [`../../lowdit-brand/brand/PALETTE.md`](../../lowdit-brand/brand/PALETTE.md) et [`../../lowdit-brand/DECISIONS.md`](../../lowdit-brand/DECISIONS.md).
-
-| Règle | Détail |
-| --- | --- |
-| Défaut | Clair : `color-scheme: light` sur `:root` avec jetons `--lowdit-color-*` dans `assets/css/tokens/colors.css` (servi aussi comme `static/assets/css/lowdit-colors.css`). |
-| Sombre explicite | `html[data-theme="dark"]` ou `data-theme="light"` force le schéma. |
-| OS | `prefers-color-scheme` **uniquement** si `data-theme="auto"`. |
-| Hors scope jalon | Pas de `light-dark()` ; pas de sombre implicite sans attribut ; vues premium / coque (`minigo.css`, `views/*`) restent sur couleurs littérales tant qu'elles ne consomment pas les rôles sémantiques. |
-| Exceptions | Frago Overgo (OS direct), Higo (`data-theme` + JS), Sligo decks (`colorway`) — documentées dans l'inventaire Brand. |
+Clair seul : palette + rôles `--lowdit-color-*` dans
+`lowdit-kit/assets/css/tokens/colors.css`, chaque rôle déclaré une fois. Le
+sombre opt-in (`data-theme`) est retiré : aucun site ne l'activait. Aucune vue
+(`views/*`) ne redéclare un rôle ; contrôle `bin/check-color-roles.mjs`. Voir
+[`../../lowdit-brand/brand/PALETTE.md`](../../lowdit-brand/brand/PALETTE.md) et
+[`../../lowdit-brand/docs/GRAMMAIRE.md`](../../lowdit-brand/docs/GRAMMAIRE.md).
 
 La prose de base (`lowdit-base.css`) et `html` consomment les rôles sémantiques ; le reste de la coque migre incrément par incrément.
 
@@ -92,7 +89,7 @@ bloc `.minigo-card` en session directe.
    le texte sous l'overlay n'est pas sélectionnable à la souris.
 5. **CSS moderne + ancien, sans fiche de compat** —
    - **Repli d'abord, amélioration ensuite** : déclarer la valeur token simple
-     (`border-color: var(--lowdit-border-subtle)`) PUIS la version moderne
+     (`border-color: var(--lowdit-color-line)`) PUIS la version moderne
      (`color-mix(...)`) dans la même règle. Un moteur ancien garde la première,
      un récent l'écrase.
    - **Amélioration tolérante au parsage** : `:has()`, `@property`, style
