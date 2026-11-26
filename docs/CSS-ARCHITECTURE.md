@@ -27,7 +27,7 @@ Attention aux **conflits de spécificité** entre prose (`.doc-body a`) et compo
 ## Couleurs (2026-11-26)
 
 Clair seul : palette + rôles `--lowdit-color-*` dans
-`lowdit-kit/assets/css/tokens/colors.css`, chaque rôle déclaré une fois. Le
+`lowdit-kit/assets/css/marque.css`, chaque rôle déclaré une fois. Le
 sombre opt-in (`data-theme`) est retiré : aucun site ne l'activait. Aucune vue
 (`views/*`) ne redéclare un rôle ; contrôle `bin/check-color-roles.mjs`. Voir
 [`../../lowdit-brand/brand/PALETTE.md`](../../lowdit-brand/brand/PALETTE.md) et
