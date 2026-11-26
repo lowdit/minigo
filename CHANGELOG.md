@@ -13,6 +13,9 @@ Changement d'architecture : minigo devient le **site navigable minimal**
 
 ### Cassé
 
+- **Classe de modèle renommée** : la feuille `assets/css/views/*.css` cible
+  `.lowdit--model-<feuille>` (posée par le kit) au lieu de `.lowdit--view-<feuille>`.
+  Où : CSS d'un site qui ciblait `.lowdit--view-*`. Migrer : renommer à l'identique.
 - **Recherche Pagefind inscrite par registre** : les fichiers
   `lowdit/hooks/{head,header,body-end}` de minigo deviennent
   `search/hook-{head,header,body-end}` et sont inscrits dans
