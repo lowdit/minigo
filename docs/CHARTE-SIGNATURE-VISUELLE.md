@@ -21,7 +21,7 @@
 
 ## Accents par vue
 
-Variables `--lowdit-charte-accent` et `--lowdit-charte-gradient` sur
+Variables `--lowdit-color-brand` et `--lowdit-color-signature` sur
 `minigo--view-publisher | deck-studio | cv-vitrine | inquiry | thinktank`.
 
 Ne pas confondre avec le **cycle O** observatoire : habillage `/status/` via

@@ -1,10 +1,5 @@
 /* Vue thinktank — publications institutionnelles, crédibilité par la typo */
 .lowdit--view-thinktank {
-  --view-accent: var(--lowdit-color-text);
-  --view-surface-page: var(--lowdit-color-surface);
-}
-
-.lowdit--view-thinktank {
   background: var(--lowdit-color-surface);
 }
 
@@ -31,7 +26,7 @@
 .lowdit--view-thinktank .content-hero {
   border: none;
   padding: var(--lowdit-space-7) 0 var(--lowdit-space-5);
-  border-bottom: 1px solid var(--lowdit-border-subtle);
+  border-bottom: 1px solid var(--lowdit-color-line);
   margin-bottom: var(--lowdit-space-6);
 }
 
@@ -73,13 +68,13 @@
 
 .lowdit--view-thinktank .lowdit-card {
   border-radius: var(--lowdit-radius-sm);
-  border: 1px solid var(--lowdit-border-subtle);
+  border: 1px solid var(--lowdit-color-line);
   border-left: 3px solid var(--lowdit-color-text);
   background: var(--lowdit-color-surface);
 }
 
 .lowdit--view-thinktank .repogo-article .lowdit-page-header {
-  border-bottom: 1px solid var(--lowdit-border-subtle);
+  border-bottom: 1px solid var(--lowdit-color-line);
   padding-bottom: var(--lowdit-space-5);
   margin-bottom: var(--lowdit-space-6);
 }
@@ -95,7 +90,3 @@
   line-height: var(--lowdit-line-body);
 }
 
-/* Règles de la vue, sorties des feuilles communes du kit (2026-11-25). */
-.lowdit--view-thinktank {
-  --lowdit-charte-accent: var(--lowdit-color-text);
-}
