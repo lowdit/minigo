@@ -37,7 +37,7 @@ hugo -s exampleSite server
 | `view` | *(auto)* | Vue premium : `publisher`, `deck-studio`, `thinktank`, `cv-vitrine`, `inquiry`, `catalog`, ou `none` |
 | `skin` | — | Alias de `view` (rétrocompat.) |
 
-Charte éditoriale des vues : **`lowdit-brand/brand/VUES-PREMIUM.md`**. Jetons et CSS : **`lowdit-kit`** (voir son README).
+Charte éditoriale des vues : **`lowdit-kit/docs/MODELES.md`**. Jetons et CSS : **`lowdit-kit`** (voir son README).
 
 ## GitHub Pages
 

@@ -140,4 +140,4 @@ Une **vue** (`params.lowdit.view`) fixe la posture éditoriale ; les **moteurs**
 | `publisher` | Catalogue éditorial | Repogo |
 | `inquiry` | Enquêtes, formulaires | Fromago |
 
-Intentions détaillées : `lowdit-brand/brand/VUES-PREMIUM.md`. Tokens et CSS : `lowdit-brand/docs/DESIGN-SYSTEM.md` (retiré le 2026-11-26).
+Intentions détaillées : `lowdit-kit/docs/MODELES.md`. Tokens et CSS : `lowdit-brand/docs/DESIGN-SYSTEM.md` (retiré le 2026-11-26).
