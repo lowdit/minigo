@@ -46,7 +46,7 @@ Charte éditoriale des vues : **`lowdit-brand/brand/VUES-PREMIUM.md`**. Jetons e
 - **Site utilisateur à la racine** : `content/` + `hugo.toml` à la racine → mettre `.` dans `.github/hugo-site-dir`
 - Override : variable `HUGO_SITE_DIR` ou entrée manuelle *workflow_dispatch*
 
-Empilement typique : `theme = ["minigo", "repogo"]` — voir `lowdit-brand/docs/PLAN-UNIVERS-SITES.md` et `docs/COHABITATION-VUES.md`.
+Empilement typique : `theme = ["repogo", "minigo"]` ; règles : `lowtech-dev-method/docs/REGLES-UNIVERS-LOWDIT.md`.
 
 ### Galerie catalog
 

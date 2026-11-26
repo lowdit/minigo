@@ -1,6 +1,6 @@
 # Accessibilité — développement Minigo (opérationnel)
 
-Ce fichier est la couche **code**. Les autres dimensions (constat, référentiel, parc, personnes, pédagogie) sont dans l’analyse brouillon [`accessibilite-avec-ia.md`](../../bertrandkeller.github.io/content/resources/accessibility/analyse/accessibilite-avec-ia.md). Le schéma SeeCode [`univers-lowdit-architecture`](../../lowtech-dev-method/docs/diagrams/README.md) dit quel dépôt tient quelle vérité. Il ne décrit pas le cycle de correction d’un composant.
+Ce fichier est la couche **code**. Les autres dimensions (constat, référentiel, parc, personnes, pédagogie) sont dans l’analyse brouillon [`accessibilite-avec-ia.md`](../../bertrandkeller.github.io/content/resources/accessibility/analyse/accessibilite-avec-ia.md). Le schéma SeeCode `univers-lowdit-architecture` dit quel dépôt tient quelle vérité. Il ne décrit pas le cycle de correction d’un composant.
 
 > Canon stratégique : [`../../lowtech-dev-method/docs/STRATEGIE-A11Y-THEME-MINIGO.md`](../../lowtech-dev-method/docs/STRATEGIE-A11Y-THEME-MINIGO.md)  
 > Architecture CSS : [`CSS-ARCHITECTURE.md`](CSS-ARCHITECTURE.md) · Gates composants Brand : [`../../lowdit-brand/docs/ACCESSIBILITY-REFERENCES.md`](../../lowdit-brand/docs/ACCESSIBILITY-REFERENCES.md)
