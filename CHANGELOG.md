@@ -13,6 +13,10 @@ Changement d'architecture : minigo devient le **site navigable minimal**
 
 ### Cassé
 
+- **Retiré : copies des logos et favicons des modules** (`assets/logos/{repogo,sligo,resugo,fromago}.png`,
+  `assets/favicons/{repogo,sligo,resugo,fromago}/`) : chaque module porte les siens.
+  Où : un site qui importe minigo **sans** le module et écrit `logo = "logos/repogo.png"`.
+  Migrer : importer le module, ou fournir le fichier au même chemin dans le site.
 - **Classe de modèle renommée** : la feuille `assets/css/views/*.css` cible
   `.lowdit--model-<feuille>` (posée par le kit) au lieu de `.lowdit--view-<feuille>`.
   Où : CSS d'un site qui ciblait `.lowdit--view-*`. Migrer : renommer à l'identique.
