@@ -59,8 +59,7 @@ hugo mod get github.com/lowdit/minigo
 theme = "minigo"
 
 [params.lowdit]
-  siteProfile = "library"   # library | hub
-  view = "thinktank"        # thinktank | catalog | deck-studio | cv-vitrine | publisher | inquiry
+  model = "hub"             # catalog | hub | showroom (minigo) ; publisher, decks, cv… (modules)
   mainSections = ["reports"]
 ```
 
@@ -80,8 +79,7 @@ theme = "minigo"
 
 | Clé | Défaut | Rôle |
 | --- | --- | --- |
-| `view` | *(auto)* | Posture : `thinktank`, `catalog`, `deck-studio`, `cv-vitrine`, `publisher`, `inquiry`, `none` |
-| `siteProfile` | `library` | `library` / `hub` (accueil), `cv`, `publisher`, `presentations`, `inquiry` |
+| `model` | `catalog` | Modèle du site : `catalog`, `hub`, `showroom` (minigo) ; `publisher`, `decks`, `cv`, `inquiry`, `drill` (modules) |
 | `mainSections` | `["reports"]` | Sections pour « Derniers documents » |
 | `search` | `""` | `"pagefind"` active la barre de recherche |
 | `listStyle` | `timeline` | `timeline`, `cards`, ou `layout: gallery` sur l'`_index` |
@@ -93,7 +91,7 @@ theme = "minigo"
 
 **Ajouter un document** — créer `content/reports/mon-document/index.md` (front matter `title`, `description`, `date`).
 
-**Changer la vue** — `view = "catalog"` dans `params.lowdit`, puis `hugo server`.
+**Changer de modèle** — `model = "catalog"` dans `params.lowdit`, puis `hugo server`.
 
 **Activer la recherche**
 
