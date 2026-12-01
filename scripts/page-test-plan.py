@@ -92,7 +92,7 @@ def main() -> int:
         for item in qa:
             print(f"    [qa]   {item.get('label')}")
         print()
-    print("Ensuite : cd exampleSite && HUGO_ENV=dev hugo server")
+    print("Ensuite : cd exampleSite && HUGO_LOWDIT_DEBUG=1 hugo server")
     return 0
 
 
