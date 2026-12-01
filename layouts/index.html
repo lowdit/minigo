@@ -1,9 +1,9 @@
 {{ define "main" }}
-{{- /* Accueil du modèle ([params.lowdit] model) : le partial `home` déclaré par
-       le modèle, s'il existe (repogo : publisher, resugo : cv, minigo : hub,
-       showroom, decks) ; sinon l'accueil par défaut ci-dessous. */ -}}
-{{- $model := partial "lowdit/resolve-model.html" . -}}
-{{- $home := index (site.Params.lowdit.models | default dict) $model "home" | default "" -}}
+{{- /* Accueil du modèle ([params.lowdit] model) : le partial `accueil` déclaré
+       par le module qui sert le modèle (data/lowdit/modules/*.yaml ; repogo :
+       publisher, resugo : cv, minigo : hub, showroom, decks) ou `home` du site
+       (lowdit/model) ; sinon l'accueil par défaut ci-dessous. */ -}}
+{{- $home := (partial "lowdit/model.html" .).accueil | default "" -}}
 {{- if and $home (templates.Exists (printf "_partials/%s" $home)) -}}
   {{ partial $home . }}
 {{- else -}}

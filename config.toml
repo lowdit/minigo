@@ -16,7 +16,7 @@
   logo = "logos/minigo.png"
   faviconDir = "favicons/minigo"
   # Modèle du site : `model = "<nom>"` (défaut : catalog). Les modèles sont
-  # déclarés par les modules qui les servent (voir [params.lowdit.models]).
+  # déclarés par les modules qui les servent (data/lowdit/modules/<module>.yaml).
   listStyle = "timeline"
   paginate = 20
   showSummary = true
@@ -25,18 +25,7 @@
   showPresentationLink = true
   search = ""
 
-# Modèles servis par minigo : accueil (home) et feuille (sheet, assets/css/views/).
-# Un autre module peut compléter un modèle (ex. sligo ajoute la feuille de decks).
-[params.lowdit.models.catalog]
-  sheet = "catalog"
-[params.lowdit.models.hub]
-  home = "home/thinktank.html"
-  sheet = "thinktank"
-[params.lowdit.models.showroom]
-  home = "home/ds-showroom.html"
-  sheet = "thinktank"
-[params.lowdit.models.decks]
-  home = "home/presentations.html"
+# Modèles servis par minigo (accueil, feuille) : data/lowdit/modules/minigo.yaml.
 
 # Recherche Pagefind inscrite aux points d'accroche du kit (active si
 # [params.lowdit] search = "pagefind").

@@ -1,0 +1,19 @@
+# Inscription du module dans le kit (lowdit-kit/docs/CSS.md, « Inscription
+# d'un module » ; lu par lowdit/modules). Un site surcharge un réglage par
+# [params.lowdit.models.<modèle>] (sheet, home…), sans recopier ce fichier.
+nom: minigo
+# Régions remplies : en-tête (recherche, accroche), ouverture, corps et liste
+# (gabarits _default/single, _default/list, partial list/items).
+regions: [en-tete, ouverture, corps, liste]
+modeles:
+  catalog:
+    feuille: views/catalog
+  hub:
+    accueil: home/thinktank.html
+    feuille: views/thinktank
+  showroom:
+    accueil: home/ds-showroom.html
+    feuille: views/thinktank
+  decks:
+    # La feuille du modèle vient de sligo (data/lowdit/modules/sligo.yaml).
+    accueil: home/presentations.html

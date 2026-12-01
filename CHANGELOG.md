@@ -11,6 +11,14 @@ Changement d'architecture : minigo devient le **site navigable minimal**
 (accueil, rubriques, listes, recherche). Le visuel et la coque viennent de
 `lowdit-kit`, que minigo importe : rien à ajouter côté site.
 
+### Modifié
+
+- **Modèles inscrits par données** : `data/lowdit/modules/minigo.yaml`
+  (accueil et feuille de `catalog`, `hub`, `showroom`, `decks`) remplace les
+  tables `[params.lowdit.models.*]` de `config.toml`. L'accueil est lu par
+  `lowdit/model` (kit) : `[params.lowdit.models.<m>] home` d'un site
+  l'emporte toujours. Rien à migrer côté site.
+
 ### Cassé
 
 - **Retiré : copies des logos et favicons des modules** (`assets/logos/{repogo,sligo,resugo,fromago}.png`,
