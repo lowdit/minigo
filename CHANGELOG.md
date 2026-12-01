@@ -91,6 +91,7 @@ débogage), shortcodes `mermaid` et `css-doodle`.
 
 - `thinktank.css, catalog.css` lit les rôles du kit (`--lowdit-color-*`) au lieu de la palette
   Lowdit : une marque déclinée s'y applique. Même rendu pour Lowdit.
+- **Doc : activation des outils de test** (`docs/A11Y-DEVELOPMENT.md`, `scripts/page-test-plan.py`) : `HUGO_ENV=dev` est déprécié par le kit pour afficher le rail Test, checka11y et le debug (warning `lowdit-hugo-env-dev`, retrait en lowdit-kit v0.4.0). Migrer : `HUGO_LOWDIT_DEBUG=1 hugo server` ou `[params.lowdit] debug = true`.
 
 ## v0.5.0 — 2026-11-02
 

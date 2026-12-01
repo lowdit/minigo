@@ -23,7 +23,7 @@ Le correctif atterrit dans le composant. On ouvre ensuite la page de ce composan
 | Outil | Usage |
 | --- | --- |
 | `assets/css/debug.css` / checka11y | Repérage grossier en local — **pas** gate prod |
-| **`data/test_plan.yaml` + rail « Test »** | Checklist a11y + QA par page (`HUGO_ENV=dev`) |
+| **`data/test_plan.yaml` + rail « Test »** | Checklist a11y + QA par page (`HUGO_LOWDIT_DEBUG=1` ou `[params.lowdit] debug = true`) |
 | **`scripts/page-test-plan.py`** | Même plan **avant** `hugo server` (terminal) |
 | Tab + zoom 200 % | Obligatoire humain ou IA avec checklist |
 | axe / extensions | Rail (inject axe-core), WAVE / Insights — **signal** |
@@ -31,7 +31,7 @@ Le correctif atterrit dans le composant. On ouvre ensuite la page de ce composan
 
 ```bash
 python3 scripts/page-test-plan.py exampleSite
-cd exampleSite && HUGO_ENV=dev hugo server
+cd exampleSite && HUGO_LOWDIT_DEBUG=1 hugo server
 ```
 
 ## Ce que l’IA ne doit pas faire
