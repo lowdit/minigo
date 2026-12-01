@@ -41,7 +41,7 @@ Charte éditoriale des vues : **`lowdit-kit/docs/MODELES.md`**. Jetons et CSS : 
 
 ## GitHub Pages
 
-- `.github/workflows/gh-pages.yml` + `scripts/hugo-pages-build.sh`
+- `.github/workflows/gh-pages.yml` → workflow réutilisable `lowdit-kit/.github/workflows/hugo-pages.yml`
 - **Démo thème** : `.github/hugo-site-dir` contient `exampleSite`
 - **Site utilisateur à la racine** : `content/` + `hugo.toml` à la racine → mettre `.` dans `.github/hugo-site-dir`
 - Override : variable `HUGO_SITE_DIR` ou entrée manuelle *workflow_dispatch*
