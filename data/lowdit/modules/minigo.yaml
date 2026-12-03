@@ -5,6 +5,12 @@ nom: minigo
 # Régions remplies : en-tête (recherche, accroche), ouverture, corps et liste
 # (gabarits _default/single, _default/list, partial list/items).
 regions: [en-tete, ouverture, corps, liste]
+# Gabarits du kit remplacés (lu par check-frontieres, règle F4) : les
+# listes et pages « riches » de minigo (style de liste, pagination, date,
+# liens d'export), que le repli du kit ne fait pas.
+masque:
+  layouts/_default/single.html: page avec date et liens d'export (exports/links)
+  layouts/_default/list.html: liste riche (list/items, style timeline ou autre, pagination)
 modeles:
   catalog:
     feuille: views/catalog
