@@ -11,6 +11,18 @@ Changement d'architecture : minigo devient le **site navigable minimal**
 (accueil, rubriques, listes, recherche). Le visuel et la coque viennent de
 `lowdit-kit`, que minigo importe : rien à ajouter côté site.
 
+### Ajouté
+
+- **Masques déclarés** (`data/lowdit/modules/minigo.yaml`, `masque:`) :
+  `_default/single.html` (date, liens d'export) et `_default/list.html`
+  (liste riche, pagination) remplacent les replis du kit, raison écrite
+  (contrôle F4 de `lowdit-kit/scripts/check-frontieres.mjs`). Rien à migrer.
+
+### Retiré
+
+- `require` figé de `exampleSite/go.mod` (F8) : l'exampleSite suit la
+  dernière version (`replace` sur le module gardé).
+
 ### Modifié
 
 - **Modèles inscrits par données** : `data/lowdit/modules/minigo.yaml`
