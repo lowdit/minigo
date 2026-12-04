@@ -23,6 +23,14 @@ Changement d'architecture : minigo devient le **site navigable minimal**
   tables `[params.lowdit.models.*]` de `config.toml`. L'accueil est lu par
   `lowdit/model` (kit) : `[params.lowdit.models.<m>] home` d'un site
   l'emporte toujours. Rien à migrer côté site.
+- **Feuille Pagefind déclarée, plus liée à la main (F5)** : la feuille
+  `pagefind/pagefind-ui.css` est une feuille « après build » de
+  `data/lowdit/modules/minigo.yaml` (`feuilles:`, `apres-build:`, condition
+  `lowdit.search: pagefind`) ; le partial `search/pagefind-assets` ne pose plus
+  que le `<script>`. Le lien passe après toutes les couches, juste après la
+  feuille assemblée. Où : un site qui appelait `search/pagefind-assets` seul,
+  sans la coque du kit, n'a plus la feuille. Migrer : rien si la coque est
+  celle du kit.
 
 ### Cassé
 
