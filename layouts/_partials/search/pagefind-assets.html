@@ -1,3 +1,4 @@
-{{/* CSS/JS Pagefind — dans le <head> uniquement (pas dans le header flex). */}}
-<link rel="stylesheet" href="{{ "pagefind/pagefind-ui.css" | relURL }}">
+{{/* JS Pagefind — dans le <head> uniquement (pas dans le header flex).
+     La feuille pagefind-ui.css n'est plus liée ici : elle est déclarée dans
+     data/lowdit/modules/minigo.yaml (feuille `apres-build`, F5). */}}
 <script src="{{ "pagefind/pagefind-ui.js" | relURL }}" defer></script>

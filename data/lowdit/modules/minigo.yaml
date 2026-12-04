@@ -23,3 +23,12 @@ modeles:
   decks:
     # La feuille du modèle vient de sligo (data/lowdit/modules/sligo.yaml).
     accueil: home/presentations.html
+
+# Feuilles hors de la coque (lowdit-kit/docs/CSS.md, « Feuilles de page »).
+# Aucun gabarit du module ne pose <link> ni <style> (F5).
+feuilles:
+  # Écrite par `pagefind --site public` après le build Hugo : lien posé par le
+  # kit après toutes les couches (ni empreinte, ni ressource Hugo).
+  - feuille: pagefind-ui
+    apres-build: pagefind/pagefind-ui.css
+    quand: { site: { lowdit.search: pagefind } }
