@@ -1,4 +1,7 @@
 /* Vue thinktank — publications institutionnelles, crédibilité par la typo */
+/* R2 (décision humaine du 2026-12-08, comme resugo) : le rendu actuel est gardé. Retirées : la mise en page
+   du bandeau, la taille et la couleur du titre, la couleur du sur-titre, que la coque du kit (même
+   spécificité, feuille plus tardive) battait déjà en rendu par défaut. À rouvrir en R3 si le bandeau doit changer. */
 .lowdit--model-thinktank {
   background: var(--lowdit-color-surface);
 }
@@ -22,26 +25,9 @@
   max-width: var(--lowdit-content-wide);
 }
 
-.lowdit--model-thinktank .lowdit-hero,
-.lowdit--model-thinktank .content-hero {
-  border: none;
-  padding: var(--lowdit-space-7) 0 var(--lowdit-space-5);
-  border-bottom: 1px solid var(--lowdit-color-line);
-  margin-bottom: var(--lowdit-space-6);
-}
-
 .lowdit--model-thinktank .lowdit-hero h1,
 .lowdit--model-thinktank .content-hero h1 {
-  font-size: var(--lowdit-font-size-display);
-  letter-spacing: var(--lowdit-tracking-tight, -0.02em);
   line-height: var(--lowdit-line-tight);
-  max-width: 20ch;
-  color: var(--lowdit-color-text);
-}
-
-.lowdit--model-thinktank .lowdit-hero__eyebrow,
-.lowdit--model-thinktank .content-hero__eyebrow {
-  color: var(--lowdit-color-text);
 }
 
 .lowdit--model-thinktank .lowdit-timeline li {
