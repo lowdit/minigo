@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- if eq (.Params.layout | default .Layout) "gallery" -}}
-  {{ partial "catalog/section-gallery.html" . }}
+  {{ partial "catalog/section-gallery.html" (dict "page" . "forme" "lowdit") }}
 {{- else -}}
 <div class="lowdit-page-header">
   <h1>{{ .Title }}</h1>

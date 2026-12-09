@@ -32,3 +32,5 @@ feuilles:
   - feuille: pagefind-ui
     apres-build: pagefind/pagefind-ui.css
     quand: { site: { lowdit.search: pagefind } }
+  # Carte « avec visuel » : forme de lowdit-card (kit R5a K1), seulement sur les galeries de liste.
+  - { feuille: components/card-visual, couche: elements, quand: { layouts: [gallery] } }
