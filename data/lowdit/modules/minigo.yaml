@@ -34,3 +34,5 @@ feuilles:
     quand: { site: { lowdit.search: pagefind } }
   # Carte « avec visuel » : forme de lowdit-card (kit R5a K1), seulement sur les galeries de liste.
   - { feuille: components/card-visual, couche: elements, quand: { layouts: [gallery] } }
+  # Accueil « présentations » (home/presentations) : mêmes cartes, sur la page d'accueil.
+  - { feuille: components/card-visual, couche: elements, quand: { accueil: true } }

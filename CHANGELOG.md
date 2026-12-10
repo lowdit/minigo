@@ -7,6 +7,7 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ## Non publié
 
+- **R5a K1f : l'accueil `home/presentations` (decks) passe à la carte du kit.** `catalog/card` avec `forme: lowdit`, grille `lowdit-cards`, `catalog/styles.html` retiré ; `components/card-visual` aussi chargé sur l'accueil. Migrer : rien.
 - **R5a K1b : la galerie de liste (`layout: gallery`) passe à la carte unique du kit.** `layouts/_default/list.html` appelle `catalog/section-gallery.html` avec `forme: lowdit` ; cartes `lowdit-card` avec visuel au lieu de `catalog-card` ; feuille `components/card-visual` déclarée dans `data/lowdit/modules/minigo.yaml` (`quand: { layouts: [gallery] }`). Visible : grille à 2 colonnes à 1280 px (20,5 rem minimum au lieu de 16 rem), titre de carte plus grand (`type-lg`), style de carte du modèle. **Migrer** : rien (les sites qui surchargent `catalog-card` dans leur CSS de galerie : déplacer leurs règles sur `.lowdit-card`).
 
 Changement d'architecture : minigo devient le **site navigable minimal**

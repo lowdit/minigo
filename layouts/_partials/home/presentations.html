@@ -14,12 +14,11 @@
   </div>
   {{- with $sec -}}
     {{- $pages := .RegularPages.ByDate.Reverse -}}
-    <section class="catalog-grid">
+    <section class="lowdit-cards">
       {{- range $i, $p := $pages -}}
-        {{ partial "catalog/card.html" (dict "page" $p "index" $i "visualLabel" "▶") }}
+        {{ partial "catalog/card.html" (dict "page" $p "index" $i "visualLabel" "▶" "heading" "h3" "forme" "lowdit") }}
       {{- end -}}
     </section>
-    {{ partial "catalog/styles.html" . }}
   {{- else -}}
     <p>{{ i18n "list-empty" }}</p>
   {{- end -}}
