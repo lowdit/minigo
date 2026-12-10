@@ -2,76 +2,76 @@
 /* R2 (décision humaine du 2026-12-08, comme resugo) : le rendu actuel est gardé. Retirées : la mise en page
    du bandeau, la taille et la couleur du titre, la couleur du sur-titre, que la coque du kit (même
    spécificité, feuille plus tardive) battait déjà en rendu par défaut. À rouvrir en R3 si le bandeau doit changer. */
-.lowdit--model-thinktank {
+.model-thinktank {
   background: var(--lowdit-color-surface);
 }
 
-.lowdit--model-thinktank .lowdit-page-bg {
+.model-thinktank .lowdit-page-bg {
   background: var(--lowdit-color-surface);
 }
 
-.lowdit--model-thinktank .lowdit-page-bg::before,
-.lowdit--model-thinktank .lowdit-page-bg::after {
+.model-thinktank .lowdit-page-bg::before,
+.model-thinktank .lowdit-page-bg::after {
   display: none;
 }
 
-.lowdit--model-thinktank .lowdit-header {
+.model-thinktank .lowdit-header {
   border-bottom: 2px solid var(--lowdit-color-text);
   padding-block: var(--lowdit-space-4);
   background: var(--lowdit-color-surface);
 }
 
-.lowdit--model-thinktank .lowdit-main {
+.model-thinktank .lowdit-main {
   max-width: var(--lowdit-content-wide);
 }
 
-.lowdit--model-thinktank .lowdit-hero h1,
-.lowdit--model-thinktank .content-hero h1 {
+.model-thinktank .lowdit-hero h1,
+.model-thinktank .content-hero h1 {
   line-height: var(--lowdit-line-tight);
 }
 
-.lowdit--model-thinktank .lowdit-timeline li {
+.model-thinktank .lowdit-timeline li {
   padding: var(--lowdit-space-4) 0;
 }
 
-.lowdit--model-thinktank .lowdit-timeline time {
+.model-thinktank .lowdit-timeline time {
   font-variant-numeric: tabular-nums;
   font-size: 0.8125rem;
   letter-spacing: var(--lowdit-tracking-label, 0.04em);
   text-transform: uppercase;
 }
 
-.lowdit--model-thinktank .lowdit-timeline a {
+.model-thinktank .lowdit-timeline a {
   font-size: 1.0625rem;
   font-weight: 600;
   color: var(--lowdit-color-text);
   text-decoration: none;
 }
 
-.lowdit--model-thinktank .lowdit-timeline a:hover {
+.model-thinktank .lowdit-timeline a:hover {
   color: var(--lowdit-color-accent);
 }
 
-.lowdit--model-thinktank .lowdit-card {
+.model-thinktank .lowdit-card {
   border-radius: var(--lowdit-radius-sm);
   border: 1px solid var(--lowdit-color-line);
   border-left: 3px solid var(--lowdit-color-text);
   background: var(--lowdit-color-surface);
 }
 
-.lowdit--model-thinktank .repogo-article .lowdit-page-header {
+.model-thinktank .repogo-article .lowdit-page-header {
   border-bottom: 1px solid var(--lowdit-color-line);
   padding-bottom: var(--lowdit-space-5);
   margin-bottom: var(--lowdit-space-6);
 }
 
-.lowdit--model-thinktank .repogo-article h1 {
+.model-thinktank .repogo-article h1 {
   font-size: clamp(1.85rem, 3.2vw, 2.5rem);
   letter-spacing: -0.02em;
   line-height: var(--lowdit-line-tight);
 }
 
-.lowdit--model-thinktank .lowdit-body {
+.model-thinktank .lowdit-body {
   max-width: var(--lowdit-content-default);
   line-height: var(--lowdit-line-body);
 }

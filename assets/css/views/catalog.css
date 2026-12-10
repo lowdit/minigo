@@ -1,17 +1,17 @@
 /* Vue catalog — bibliothèque neutre */
-.lowdit--model-catalog .lowdit-header {
+.model-catalog .lowdit-header {
   background: var(--lowdit-color-surface);
   border-bottom: 1px solid var(--lowdit-color-line);
 }
 
-.lowdit--model-catalog .lowdit-main {
+.model-catalog .lowdit-main {
   max-width: var(--lowdit-content-default);
 }
 
-.lowdit--model-catalog .lowdit-hero {
+.model-catalog .lowdit-hero {
   border-bottom: 1px solid var(--lowdit-color-line);
 }
 
-.lowdit--model-catalog .lowdit-hero__eyebrow {
+.model-catalog .lowdit-hero__eyebrow {
   color: var(--lowdit-color-accent);
 }
