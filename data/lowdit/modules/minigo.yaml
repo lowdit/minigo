@@ -13,11 +13,14 @@ masque:
   layouts/_default/list.html: liste riche (list/items, style timeline ou autre, pagination)
 modeles:
   catalog:
+    libelle: Catalogue
     feuille: views/catalog
   hub:
+    libelle: Accueil de rubrique
     accueil: home/thinktank.html
     feuille: views/thinktank
   showroom:
+    libelle: Vitrine
     accueil: home/ds-showroom.html
     feuille: views/thinktank
   decks:
