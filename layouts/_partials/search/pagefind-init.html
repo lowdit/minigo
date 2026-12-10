@@ -8,5 +8,8 @@
         placeholder: {{ i18n "search-placeholder" }}
       }
     });
+    // Pagefind crée le champ sans nom accessible (placeholder seul) : on le nomme.
+    var champ = document.querySelector('[data-pagefind-ui] input');
+    if (champ) champ.setAttribute('aria-label', {{ i18n "search-label" }});
   });
 </script>

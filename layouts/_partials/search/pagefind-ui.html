@@ -1,4 +1,5 @@
-{{/* Zone de recherche Pagefind (post-build : npx pagefind --site public). */}}
-<div class="lowdit-search" data-pagefind-ui>
-  <label class="visually-hidden" for="pagefind-input">{{ i18n "search-label" }}</label>
-</div>
+{{/* Zone de recherche Pagefind (post-build : npx pagefind --site public).
+     Le bloc reste vide : Pagefind y insère le champ en JavaScript
+     (search/pagefind-init.html). Sans JS ni index, il ne prend aucune place
+     (`.lowdit-search:empty`) et la navigation reste alignée à droite. */}}
+<div class="lowdit-search" data-pagefind-ui></div>
