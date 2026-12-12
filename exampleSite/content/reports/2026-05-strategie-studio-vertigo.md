@@ -53,20 +53,6 @@ Chaque territoire dispose d’un répertoire de tons, d’exemples et de contre-
 
 Plutôt qu’une refonte totale, nous avons opté pour une **évolution** : conservation des signaux reconnaissables, mais simplification du système graphique et assouplissement de son usage.
 
-{{< css-doodle >}}
-:doodle {
-  grid: 5 / 5;
-  gap: 2px;
-  width: 200px;
-  height: 200px;
-  border-radius: 12px;
-}
-background: @p(#14C6B1, #0E1A2B, #E8F5F2, transparent);
-border-radius: @r(50%);
-transform: scale(@r(0.4, 1));
-{{< /css-doodle >}}
-
-Ce petit motif génératif illustre le principe d’**unité dans la variation** que porte la nouvelle identité.
 
 ## Plan de déploiement
 
