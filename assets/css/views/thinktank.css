@@ -22,7 +22,7 @@
 }
 
 .model-thinktank .lowdit-main {
-  max-width: var(--lowdit-content-wide);
+  max-width: var(--lowdit-width-large);
 }
 
 .model-thinktank .lowdit-hero h1,
@@ -72,7 +72,7 @@
 }
 
 .model-thinktank .lowdit-body {
-  max-width: var(--lowdit-content-default);
+  max-width: var(--lowdit-width-standard);
   line-height: var(--lowdit-line-body);
 }
 

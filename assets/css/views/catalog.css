@@ -5,7 +5,7 @@
 }
 
 .model-catalog .lowdit-main {
-  max-width: var(--lowdit-content-default);
+  max-width: var(--lowdit-width-standard);
 }
 
 .model-catalog .lowdit-hero {
