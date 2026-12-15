@@ -4,7 +4,7 @@
     <h1>{{ .Title }}</h1>
     {{ if (partial "lowdit/display-flags.html" .).showDate }}{{- with partial "lowdit/page-date.html" . -}}<p class="lowdit-desc">{{ . }}</p>{{- end -}}{{ end }}
   </header>
-  {{ partial "exports/links.html" . }}
+  {{ if templates.Exists "partials/exports/links.html" }}{{ partial "exports/links.html" . }}{{ end }}
   <div class="lowdit-body">
     {{ .Content }}
   </div>
