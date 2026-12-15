@@ -9,7 +9,7 @@ regions: [en-tete, ouverture, corps, liste]
 # listes et pages « riches » de minigo (style de liste, pagination, date,
 # liens d'export), que le repli du kit ne fait pas.
 masque:
-  layouts/_default/single.html: page avec date et liens d'export (exports/links)
+  layouts/_default/single.html: page avec date ; liens d'export si exports/links est fourni
   layouts/_default/list.html: liste riche (list/items, style timeline ou autre, pagination)
 modeles:
   catalog:
