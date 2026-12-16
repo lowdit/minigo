@@ -37,7 +37,7 @@
 .model-thinktank .lowdit-timeline time {
   font-variant-numeric: tabular-nums;
   font-size: 0.8125rem;
-  letter-spacing: var(--lowdit-tracking-label, 0.04em);
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
